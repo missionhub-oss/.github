@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Mission Forge Contributor Program</title>
+  <desc id="desc">进程使命开源贡献者成长计划。学习、实践、贡献、成长。参与 Zephyr、Linux 和 Yocto 的真实贡献，积累工程能力。</desc>
+  <style>
+    .paper{fill:#111111}.ink{fill:#efeee9}.muted{fill:#b5b4ae}.accent{fill:#e84c22}.line{fill:none;stroke:#efeee9;stroke-opacity:.18;stroke-width:1.5}.red-line{fill:none;stroke:#e84c22;stroke-width:2}
+    text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,monospace;font-size:16px;letter-spacing:1.4px}.headline{font-size:106px;font-weight:800;letter-spacing:-6px}.chapter{font-size:92px;font-weight:800;letter-spacing:-5px}.zh{font-size:34px;font-weight:600;letter-spacing:1px}.detail{font-size:24px}.scene{opacity:0;animation-duration:30s;animation-iteration-count:infinite}.intro{opacity:1;animation-name:intro}.learn{animation-name:learn}.build{animation-name:build}.contribute{animation-name:contribute}.grow{animation-name:grow}
+    .turn{animation:turn 30s linear infinite;transform-origin:880px 312px}.counterturn{animation:turn 22s linear infinite reverse;transform-origin:880px 312px}.float{animation:float 6s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}.slide{animation:slide 6s ease-in-out infinite}.progress{animation:progress 30s linear infinite;transform:scaleX(0)}
+    @keyframes intro{0%,16%,98%,100%{opacity:1}18%,96%{opacity:0}}
+    @keyframes learn{0%,16%,38%,100%{opacity:0}18%,36%{opacity:1}}
+    @keyframes build{0%,36%,58%,100%{opacity:0}38%,56%{opacity:1}}
+    @keyframes contribute{0%,56%,78%,100%{opacity:0}58%,76%{opacity:1}}
+    @keyframes grow{0%,76%,98%,100%{opacity:0}78%,96%{opacity:1}}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    @keyframes float{0%,100%{transform:translateY(5px)}50%{transform:translateY(-9px)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes slide{0%,100%{transform:translateX(-8px)}50%{transform:translateX(10px)}}
+    @keyframes progress{to{transform:scaleX(1)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}.scene{opacity:0}.intro{opacity:1}.progress{transform:scaleX(1)}}
+  </style>
+  <defs>
+    <g id="mark">
+      <path class="ink" d="M0 180V0h42l49 79 49-79h42v180h-44V77l-47 72-47-72v103Z"/>
+      <path class="accent" d="M202 212V32h134v43h-88v35h72v42h-72v60Z"/>
+      <circle class="accent" cx="354" cy="13" r="15"/>
+    </g>
+  </defs>
+  <path class="paper" d="M0 0h1200v650H0z"/>
+  <path class="accent" d="M0 0h1200v7H0z"/>
+  <path class="line" d="M60 100h1080M60 550h1080"/>
+  <rect x="60" y="44" width="12" height="12" class="accent"/>
+  <text x="88" y="57" class="mono ink">PROCESS MISSION</text>
+  <text x="1140" y="57" text-anchor="end" class="mono muted">MFCP / OPEN SOURCE</text>
+  <g class="turn">
+    <circle cx="880" cy="312" r="202" class="line"/>
+    <circle cx="880" cy="110" r="7" class="accent"/>
+  </g>
+  <g class="counterturn">
+    <circle cx="880" cy="312" r="161" class="red-line" stroke-dasharray="170 842" opacity=".4"/>
+    <circle cx="1041" cy="312" r="4" class="ink"/>
+  </g>
+  <path class="line" d="M650 369 1110 255M823 110l114 404"/>
+  <g class="scene intro">
+    <text x="60" y="154" class="mono muted">CONTRIBUTOR PROGRAM</text>
+    <text x="54" y="276" class="headline ink">MISSION</text>
+    <text x="54" y="378" class="headline accent">FORGE.</text>
+    <text x="60" y="454" class="zh ink">参与真实贡献，</text>
+    <text x="60" y="502" class="zh ink">积累工程能力。</text>
+    <g class="float"><g transform="translate(711 220) rotate(-8 168 106)"><use href="#mark"/></g></g>
+  </g>
+  <g class="scene learn">
+    <text x="60" y="154" class="mono muted">01 / LEARN WITH MENTORS</text>
+    <text x="54" y="290" class="chapter ink">LEARN.</text>
+    <text x="60" y="365" class="zh ink">从一个问题开始。</text>
+    <text x="60" y="422" class="detail muted">阅读资料 · 理解项目 · 与导师交流</text>
+    <text x="60" y="497" font-size="29" font-weight="700" class="accent">Zephyr / Linux / Yocto</text>
+    <g class="float">
+      <circle cx="880" cy="312" r="108" class="ink"/>
+      <circle cx="880" cy="312" r="65" class="paper"/>
+      <path d="M880 204a108 108 0 0 1 108 108H880Z" class="accent"/>
+      <circle cx="880" cy="312" r="20" class="accent pulse"/>
+      <path d="M754 438h252" class="red-line"/>
+    </g>
+  </g>
+  <g class="scene build">
+    <text x="60" y="154" class="mono muted">02 / BUILD WITH PURPOSE</text>
+    <text x="54" y="290" class="chapter ink">BUILD.</text>
+    <text x="60" y="365" class="zh ink">把想法写进代码。</text>
+    <text x="60" y="422" class="detail muted">开发 · 运行 · 验证</text>
+    <text x="60" y="497" font-size="27" class="accent">在真实项目中解决实际问题</text>
+    <g transform="translate(880 312) rotate(-8)">
+      <rect x="-112" y="-112" width="224" height="224" class="ink"/>
+      <rect x="-84" y="-84" width="168" height="168" class="paper"/>
+      <path d="m-36-30-30 30 30 30m72-60 30 30-30 30M12-44-12 44" fill="none" stroke="#e84c22" stroke-width="12"/>
+      <path d="M-76-126v-30m50 30v-30m50 30v-30m50 30v-30M-76 126v30m50-30v30m50-30v30m50-30v30M-126-76h-30m30 50h-30m30 50h-30m30 50h-30M126-76h30m-30 50h30m-30 50h30m-30 50h30" class="line"/>
+      <rect x="86" y="86" width="40" height="40" class="accent pulse"/>
+    </g>
+  </g>
+  <g class="scene contribute">
+    <text x="60" y="154" class="mono muted">03 / CONTRIBUTE UPSTREAM</text>
+    <text x="56" y="281" font-size="66" font-weight="800" letter-spacing="-3" class="ink">CONTRIBUTE.</text>
+    <text x="60" y="365" class="zh ink">让成果进入上游。</text>
+    <text x="60" y="422" class="detail muted">提交补丁 · 参与评审 · 完善修改</text>
+    <text x="60" y="497" font-size="27" class="accent">与开源社区一起打磨代码</text>
+    <g class="slide">
+      <path d="M750 224h246v190H750Z" class="ink"/>
+      <path d="M780 254h186M780 284h116" fill="none" stroke="#111111" stroke-width="9"/>
+      <path d="M780 336h72" fill="none" stroke="#e84c22" stroke-width="12"/>
+      <circle cx="986" cy="399" r="55" class="accent"/>
+      <path d="m960 398 18 18 34-36" fill="none" stroke="#111111" stroke-width="10"/>
+    </g>
+  </g>
+  <g class="scene grow">
+    <text x="60" y="154" class="mono muted">04 / GROW THROUGH PRACTICE</text>
+    <text x="54" y="290" class="chapter ink">GROW.</text>
+    <text x="60" y="365" class="zh ink">让每一次贡献留下记录。</text>
+    <text x="60" y="422" class="detail muted">导师指导 · 成果评估 · 持续参与</text>
+    <text x="60" y="497" font-size="29" font-weight="700" class="accent">学习 · 实践 · 贡献 · 成长</text>
+    <g class="float"><g transform="translate(745 239) scale(.8) rotate(-8 168 106)"><use href="#mark"/></g></g>
+    <path d="M1022 166v42m-21-21h42M722 422v28m-14-14h28" class="red-line pulse"/>
+  </g>
+  <text x="60" y="585" class="mono ink">LEARN</text>
+  <text x="254" y="585" class="mono ink">BUILD</text>
+  <text x="448" y="585" class="mono ink">CONTRIBUTE</text>
+  <text x="710" y="585" class="mono ink">GROW</text>
+  <text x="1140" y="585" text-anchor="end" class="mono muted">进程使命 / MFCP</text>
+  <g transform="translate(60 611)">
+    <path d="M0 0h1080" class="line"/>
+    <rect width="1080" height="3" y="-1" class="accent progress"/>
+  </g>
+</svg>
