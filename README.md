@@ -1,32 +1,33 @@
-# Process Mission organization profile
+# MissionHub organization profile
 
 [`profile/README.md`](profile/README.md) appears on the public overview of
-[processmission-intern](https://github.com/processmission-intern).
+[missionhub-oss](https://github.com/missionhub-oss).
 
-The profile displays an animated SVG linked to the
-[Mission Forge website](https://processmission-intern.github.io/mission-forge/).
+The profile displays an animated SVG hero matching the
+[MissionHub website](https://missionhub-oss.github.io/website/) along with quick
+links to core upstream tracks, weekly community meetings, MFCP, and community
+groups.
 
 ## Visual assets
 
-[`mission-forge-light.svg`](profile/mission-forge-light.svg) and
-[`mission-forge-dark.svg`](profile/mission-forge-dark.svg) use the Mission Forge
-website's charcoal, paper and vermilion palette, MF lettering and orbital shapes.
-The README selects the image with `prefers-color-scheme`.
+[`missionhub-light.svg`](profile/missionhub-light.svg) and
+[`missionhub-dark.svg`](profile/missionhub-dark.svg) use the MissionHub
+website's warm paper / obsidian palette, MissionHub red accent, dot-sea wave
+background, kinetic orbital dial, and floating official emblem.
+The README selects the matching theme with `prefers-color-scheme`.
 
-Each SVG contains a 30-second sequence: Mission Forge, Learn, Build, Contribute
-and Grow. CSS animates the typography and geometric artwork. With
-`prefers-reduced-motion: reduce`, the opening composition remains visible.
-All lettering uses system fonts, and each SVG is self-contained.
+CSS animates the dot-sea wave field, orbital rings, breathing glow, floating
+emblem, live status pulse, and bottom track sweep. With
+`prefers-reduced-motion: reduce`, all motion stops while preserving the layout.
+All lettering uses system fonts, and each SVG is self-contained with an
+embedded emblem image.
 
 Edit both theme files when changing the composition or copy.
-The animated SVG presentation is inspired by
-[humanfia's organization profile](https://github.com/humanfia/.github/tree/main/profile).
 
 ## Validation
 
 Validate the SVG documents with `xmllint --noout profile/*.svg` and inspect both
-themes as images in a browser. Check the complete animation, reduced motion,
-narrow layouts, and the links rendered by GitHub before publishing.
+themes rendered inside `<img>` tags in a browser before publishing.
 
 ## License
 
