@@ -3,10 +3,8 @@
 [`profile/README.md`](profile/README.md) appears on the public overview of
 [missionhub-oss](https://github.com/missionhub-oss).
 
-The profile displays an animated SVG hero matching the
-[MissionHub website](https://missionhub-oss.github.io/website/) along with quick
-links to core upstream tracks, weekly community meetings, MFCP, and community
-groups.
+The profile displays an animated SVG hero linked to the
+[MissionHub website](https://missionhub-oss.github.io/website/).
 
 ## Visual assets
 
