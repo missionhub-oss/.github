@@ -128,9 +128,8 @@
       <g class="wave-band wave-5"><circle cx="272" cy="98" r="1.45" fill="#141414" opacity="0.11"/><circle cx="560" cy="98" r="1.45" fill="#141414" opacity="0.11"/><circle cx="848" cy="98" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1136" cy="98" r="1.45" fill="#141414" opacity="0.11"/><circle cx="800" cy="144" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1088" cy="144" r="1.45" fill="#141414" opacity="0.11"/><circle cx="752" cy="190" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1040" cy="190" r="1.45" fill="#141414" opacity="0.11"/><circle cx="704" cy="236" r="1.45" fill="#141414" opacity="0.11"/><circle cx="992" cy="236" r="1.45" fill="#141414" opacity="0.11"/><circle cx="944" cy="282" r="1.45" fill="#141414" opacity="0.11"/><circle cx="32" cy="328" r="1.45" fill="#141414" opacity="0.11"/><circle cx="896" cy="328" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1184" cy="328" r="1.45" fill="#141414" opacity="0.11"/><circle cx="848" cy="374" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1136" cy="374" r="1.45" fill="#141414" opacity="0.11"/><circle cx="800" cy="420" r="1.45" fill="#141414" opacity="0.11"/><circle cx="1088" cy="420" r="1.45" fill="#141414" opacity="0.11"/><circle cx="752" cy="466" r="2.1" fill="#C30003" opacity="0.36"/><circle cx="1040" cy="466" r="1.45" fill="#141414" opacity="0.11"/><circle cx="704" cy="512" r="1.45" fill="#141414" opacity="0.11"/><circle cx="992" cy="512" r="1.45" fill="#141414" opacity="0.11"/></g>
     </g>
 
-    <!-- Header Backdrop & Top MissionHub Red Hairline -->
+    <!-- Header Backdrop -->
     <rect x="0" y="0" width="1200" height="74" fill="rgba(246, 246, 244, 0.88)"/>
-    <rect x="0" y="0" width="1200" height="4" fill="#C30003"/>
   </g>
 
   <!-- Crisp Outer Border -->
