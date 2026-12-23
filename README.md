@@ -8,8 +8,8 @@ The profile displays an animated SVG hero linked to the
 
 ## Visual assets
 
-[`missionhub-light.svg`](profile/missionhub-light.svg) and
-[`missionhub-dark.svg`](profile/missionhub-dark.svg) use the MissionHub
+[`overview-en-light.svg`](profile/overview-en-light.svg) and
+[`overview-en-dark.svg`](profile/overview-en-dark.svg) use the MissionHub
 website's warm paper / obsidian palette, MissionHub red accent, dot-sea wave
 background, kinetic orbital dial, and floating official emblem.
 The README selects the matching theme with `prefers-color-scheme`.
