@@ -14,8 +14,8 @@ website's warm paper / obsidian palette, MissionHub red accent, dot-sea wave
 background, kinetic orbital dial, and floating official emblem.
 The README selects the matching theme with `prefers-color-scheme`.
 
-CSS animates the dot-sea wave field, orbital rings, breathing glow, floating
-emblem, live status pulse, and bottom track sweep. With
+CSS animates the dot-sea wave field, orbital rings, breathing glow and floating
+emblem. With
 `prefers-reduced-motion: reduce`, all motion stops while preserving the layout.
 All lettering uses system fonts, and each SVG is self-contained with an
 embedded emblem image.
